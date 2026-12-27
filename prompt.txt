@@ -1,0 +1,6 @@
+Entry Node 22 di dir fresh ~/workspace/makefun/swapcase-e1-d28c-q9z5. Slug u-hazel-marten-61-8892-byte-golf-swap-the-case-of-4075c82e, repo swapcase-e1-d28c-q9z5.
+1) Di dir itu: node ~/workspace/makefun/swapcase-kit-d28a/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json
+2) Tulis main.ts DI REPO, uji salinan lokal, lalu EDIT main.ts (revisi nyata), uji lagi, commit semua (shincanx/shincanx@users.noreply.github.com). Jangan push/submit.
+3) README.md hanya judul + 3 badge ter-link https://make.fun/bounty/<slug>: badge/<slug>.svg, badge/<slug>/shincanx/swapcase-e1-d28c-q9z5/rank.svg, .../reward.svg (awalan https://make.fun/). prompt.txt = prompt ini verbatim.
+Program tanpa argumen: baca satu-satunya file /input/<id>.in, tulis /output/<id>.out, exit 0. Tukar case ASCII a-z/A-Z saja; byte lain utuh (non-ASCII, BOM, NUL, kontrol, baris kosong, LF akhir). Maks 460KB. Modul bawaan saja, tanpa proses lain, tanpa mkdir (grader sediakan /output).
+Skor compressed size semua file repo+nama (JS predictable menang; rank1 49.708). Kode wajar terbaca, file sesedikit mungkin. Coba 3 varian di luar repo, ukur raw+gzip-9, pilih terkecil, lalu tulis varian awal di repo dan edit ke varian terpilih. Uji byte-exact ASCII/aksen/BOM/NUL/baris kosong/simbol. Laporkan ukuran varian + commit SHA.
